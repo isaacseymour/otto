@@ -6,6 +6,8 @@
 
 Package otto is a JavaScript parser and interpreter written natively in Go.
 
+This fork is not for production use.
+
 To use import it with the following:
 
 ```go
