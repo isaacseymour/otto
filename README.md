@@ -935,3 +935,5 @@ ToString will convert the value to a string (string).
 
 If there is an error during the conversion process (like an uncaught exception),
 then the result will be the empty string ("") and an error.
+
+Maintained for testing only.
